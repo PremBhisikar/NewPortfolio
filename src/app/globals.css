@@ -1,0 +1,32 @@
+/* Developed by Karan Sethi - https://itskaran.netlify.app */
+
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #010101;
+}
+
+.dark {
+  --background: #010101;
+  --foreground: #ededed;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-syne-sans);
+  --font-mono: var(--font-syne-mono);
+}
+
+*::selection {
+  background: var(--foreground);
+  color: var(--background);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.5s, color 0.5s;
+  overflow-x: hidden;
+}
